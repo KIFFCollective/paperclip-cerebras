@@ -46,13 +46,13 @@
     "prepublishOnly": "npm run build && npm test"
   },
   "dependencies": {
-    "@paperclipai/adapter-opencode-local": "2026.1207.0",
-    "@paperclipai/adapter-utils": "2026.1207.0"
+    "@paperclipai/adapter-opencode-local": "2026.1214.0",
+    "@paperclipai/adapter-utils": "2026.1214.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
     "typescript": "^7.0.2",
-    "vite-plus": "1.10.0"
+    "vite-plus": "1.11.0"
   },
   "overrides": {
     "vite": "npm:@voidzero-dev/vite-plus-core@8.4.2000"
